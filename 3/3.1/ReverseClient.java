@@ -28,6 +28,12 @@ class ReverseClient {
 }
 
 /*
+For Uppercase only change in impl:
+public String toUpper(String str) {
+        return str.toUpperCase();
+    }
+
+
 only javajdk 8
 generate stubs and skeletons using idlj compiler: idlj -fall Reverse.idl
 compile all java files: javac *.java ReverseModule/*.java
