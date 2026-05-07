@@ -1,0 +1,57 @@
+//1.9
+
+public String compareStrings(String str1, String str2) throws RemoteException{
+    if(str1.compareTo(str2) > 0){
+        return str1;
+    } else {
+        return str2;
+    }
+}
+
+
+Client:
+System.out.println("Enter first string: ");
+String str1 = sc.nextLine();
+
+System.out.println("Enter second string: ");
+String str2 = sc.nextLine();
+
+System.out.println("Lexicographically larger string: " + serInt.compareStrings(str1, str2));
+//
+
+//
+1.10
+
+ public int countVowels(String word) throws RemoteException {
+        int count = 0;
+
+        word = word.toLowerCase(); // handle uppercase
+
+        for (int i = 0; i < word.length(); i++) {
+            char ch = word.charAt(i);
+
+            if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u') {
+                count++;
+            }
+        }
+
+        return count;
+    }
+
+//
+
+//
+1.11
+public long factorial(int n) throws RemoteException {
+        if (n < 0) {
+            throw new RemoteException("Factorial not defined for negative numbers");
+        }
+
+        long result = 1;
+
+        for (int i = 1; i <= n; i++) {
+            result *= i;
+        }
+
+        return result;
+    }
